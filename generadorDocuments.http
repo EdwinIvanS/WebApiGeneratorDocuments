@@ -1,0 +1,6 @@
+@generadorDocuments_HostAddress = http://localhost:5192
+
+GET {{generadorDocuments_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
